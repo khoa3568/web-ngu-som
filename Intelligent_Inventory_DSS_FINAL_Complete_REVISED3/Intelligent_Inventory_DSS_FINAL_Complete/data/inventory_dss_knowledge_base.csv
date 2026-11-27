@@ -1,0 +1,9 @@
+﻿doc_id,topic,content
+KB001,Reorder Point,Reorder point is the inventory level at which a replenishment order should be considered. A practical rule is demand during lead time plus safety stock.
+KB002,Safety Stock,Safety stock is an additional inventory buffer used to reduce the risk of stockout caused by demand variation or supplier delays.
+KB003,High Priority,A HIGH priority item should be reviewed first because the recommended replenishment quantity is substantially larger than normal demand or available inventory is insufficient.
+KB004,Medium Priority,A MEDIUM priority item requires replenishment planning but does not indicate the most urgent stock risk.
+KB005,Low Priority,A LOW priority item has a smaller replenishment need and can normally be handled in the regular purchasing cycle.
+KB006,Stockout,Stockout risk occurs when available inventory cannot satisfy expected demand during the relevant planning period. The decision system should flag such items for human review.
+KB007,Overstock,Overstock occurs when inventory is materially higher than expected demand. Excess inventory may increase holding costs and reduce capital efficiency.
+KB008,Human Oversight,"The DSS supports, rather than replaces, human decision makers. Managers should review unusual recommendations, supplier constraints, budget limits, and data quality before executing an order."
